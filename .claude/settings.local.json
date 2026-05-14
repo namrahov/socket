@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\AZINTELECOM\\\\IdeaProjects\\\\socket\\\\src\" -Recurse -File | ForEach-Object { $_.FullName })"
+    ]
+  }
+}
